@@ -4,20 +4,20 @@ A Maya tool for browsing, publishing, and reusing versioned assets.
 
 ## Download
 
-**Asset Manager v0.1.9** for Mac and Windows.
+**Asset Manager v0.1.10** for Mac and Windows.
 
 Click the ZIP download for your computer:
 
 | Your computer | Download | Maya versions |
 | --- | --- | --- |
-| Mac | [Download for Mac (.zip)](https://github.com/brianlaiii/AssetManager-releases/releases/download/v0.1.9/asset-manager-0.1.9-macos.zip) | 2024, 2026, 2027 |
-| Windows | [Download for Windows (.zip)](https://github.com/brianlaiii/AssetManager-releases/releases/download/v0.1.9/asset-manager-0.1.9-windows.zip) | 2024, 2025, 2026, 2027 |
+| Mac | [Download for Mac (.zip)](https://github.com/brianlaiii/AssetManager-releases/releases/download/v0.1.10/asset-manager-0.1.10-macos.zip) | 2024, 2026, 2027 |
+| Windows | [Download for Windows (.zip)](https://github.com/brianlaiii/AssetManager-releases/releases/download/v0.1.10/asset-manager-0.1.10-windows.zip) | 2024, 2025, 2026, 2027 |
 
 The ZIP is ready to use in Maya. You do not need GitHub login, Git, a separate Python installation, or a build step.
 Both links download the ready-to-install ZIP directly.
 
-This version repairs missing or damaged Arnold JPEG previews from existing EXRs when you open a clip. It updates the JPEG count in the Media List as previews become available.
-Auto repair and cache reuse were checked in Mac Maya 2024. Windows Maya, OneDrive rendering, and Windows playback speed remain unverified.
+This version defaults MP4 exports to the clip's footage FPS with an optional custom FPS override, adds customizable FPS to Import Images (default 1 FPS) and Edit FPS, and fixes mixed-format FFmpeg MP4 frame timing.
+MP4 export and FPS controls were checked in Mac Maya 2024, 2026, and 2027; the Windows Media Foundation MP4 encoder timing is checked across multiple frame rates in Windows CI. Windows Maya UI, OneDrive rendering, and interactive Windows playback remain unverified.
 
 ## Install on Windows
 
