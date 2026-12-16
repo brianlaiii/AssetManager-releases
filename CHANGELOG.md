@@ -1,5 +1,20 @@
 # Release Notes
 
+## 0.1.10
+
+- **Media Player > Export as mp4** now defaults to the clip's saved footage FPS (for example, 24 FPS for 24 FPS footage) instead of temporary review playback speed changes. An optional **Custom export FPS** toggle lets you override export speed when needed and previews the output frame count and duration.
+- **Media > Import Images** now includes an **FPS** setting that defaults to `1` FPS and accepts any custom positive frame rate.
+- Added **Edit FPS** to the Media Player **Edit** menu and Media tab context menu so saved clip frame rates can be updated without re-importing.
+- Fixed FFmpeg MP4 export frame timing and mixed-format image handling (such as mixed PNG and JPEG imports) so every frame exports with accurate speed and length, and added drop-frame Maya time-unit parsing (`29.97df`, `59.94df`).
+
+Download the ZIP for your computer:
+
+- [Download for Mac](https://github.com/brianlaiii/AssetManager-releases/releases/download/v0.1.10/asset-manager-0.1.10-macos.zip)
+- [Download for Windows](https://github.com/brianlaiii/AssetManager-releases/releases/download/v0.1.10/asset-manager-0.1.10-windows.zip)
+- [Installation guide](https://github.com/brianlaiii/AssetManager-releases#install-on-windows)
+
+Export options, Import Images FPS, Edit FPS, and FFmpeg/macOS MP4 outputs were checked in Mac Maya 2024, 2026, and 2027. Windows Media Foundation MP4 timing across multiple frame rates and package/updater checks run in Windows CI; Windows Maya UI and interactive Windows playback remain unverified.
+
 ## 0.1.9
 
 - The Media Player opens Arnold clips in **Auto** and repairs missing or damaged JPEGs from existing EXRs in the background. It prioritizes the current frame and reuses repaired JPEGs on reopen.
